@@ -15,4 +15,5 @@
 ---
 [![](https://visitcount.itsvg.in/api?id=tanay4343&icon=0&color=0)](https://visitcount.itsvg.in)
 
+![LeetCode Stats](https://leetcard.jacoblin.cool/chourasiyatanay?theme=chartreuse&font=VT323&ext=heatmap)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
