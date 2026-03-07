@@ -17,9 +17,4 @@
 
 ![LeetCode Stats](https://leetcard.jacoblin.cool/chourasiyatanay?theme=chartreuse&font=VT323&ext=heatmap)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
----
-
-![snake gif](https://github.com/tanay4343/harshit075/blob/output/github-snake-dark.svg)
-
 ---
